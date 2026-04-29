@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PFC GmbH</title>
+  <link rel="icon" type="image/png" href="../images/finaltoplogo.png">
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/services.css" />
+</head>
+<body>
+
+<button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
+  ↑
+</button>
+
+  <!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="nav-shell">
+
+    <a href="index.html" class="site-logo" aria-label="PFC Home">
+      <img src="../images/pfc-logo-dark copy.png" alt="PFC logo">
+    </a>
+
+    <nav class="site-nav desktop-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+
+      <div class="nav-dropdown">
+        <a href="services.html" class="nav-link nav-dropdown__trigger">Services</a>
+
+        <div class="nav-dropdown__menu">
+          <a href="facilities-management.html">Facilities Management</a>
+          <a href="security.html">Security</a>
+          <a href="construction-logistics.html">Construction Logistics</a>
+          <a href="access-solutions.html">Access Solutions</a>
+          <a href="data-centre-cleaning.html">Data Centre Cleaning</a>
+        </div>
+      </div>
+
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <button
+      class="mobile-menu-btn"
+      id="mobileMenuBtn"
+      type="button"
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="mobileMenu"
+    >
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-panel">
+    <div class="mobile-menu-top">
+      <a href="index.html" class="site-logo mobile-logo" aria-label="PFC Home">
+        <img src="../images/pfc-logo-dark copy.png" alt="PFC logo">
+      </a>
+
+      <button
+        class="close-btn"
+        id="closeMobileMenu"
+        type="button"
+        aria-label="Close menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav">
+  <a href="index.html" class="mobile-nav-link">Home</a>
+  <a href="about.html" class="mobile-nav-link">About</a>
+  <a href="services.html" class="mobile-nav-link">Services</a>
+  <a href="facilities-management.html" class="mobile-nav-link mobile-sub-link">Facilities Management</a>
+  <a href="security.html" class="mobile-nav-link mobile-sub-link">Security</a>
+  <a href="construction-logistics.html" class="mobile-nav-link mobile-sub-link">Construction Logistics</a>
+  <a href="access-solutions.html" class="mobile-nav-link mobile-sub-link">Access Solutions</a>
+  <a href="data-centre-cleaning.html" class="mobile-nav-link mobile-sub-link">Data Centre Cleaning</a>
+  <a href="contact.html" class="mobile-nav-link">Contact</a>
+</nav>
+
+  </div>
+</div>
+
+  <main>
+
+  <!-- HERO -->
+<section class="hero" id="hero">
+  <video
+    class="hero__bg-video"
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="auto"
+  >
+    <source src="../videos/data-center-2026-01-28-02-39-12-utc.mp4" type="video/mp4">
+    <source src="../videos/computer-center-data-center-internet-technology-2025-12-17-16-31-06-utc.mp4" type="video/mp4">
+  </video>
+
+  <div class="hero__overlay"></div>
+
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <div class="hero__title-wrap">
+        <h1 class="hero__title">
+          <span class="hero__title-word">Perfect</span>&nbsp;<span class="hero__title-word">Finish</span>&nbsp;<span class="hero__title-word">Coatings</span><span class="hero__title--mobile">PFC</span><span class="hero__title--mobile-sub">Perfect Finish Coatings</span>
+        </h1>
+        <svg class="hero__house-svg" version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1810 367" aria-hidden="true">
+          <path class="hsvg-path" d="m50.32 319.48l528.07-26.57 1.11-194.48 305.83-61.14 232.67 86.64 1.75 159.01 687.25 41.64-695.55-6.76-1.49-186.08-225.96-81.45-233 49.14-1.5 214.5" fill="#ffffff"/>
+        </svg>
+      </div>
+
+      <p class="hero__text">
+        Reliable site services delivered across facilities management, security,
+        construction logistics, access solutions and specialist support for modern
+        infrastructure environments.
+      </p>
+
+      <div class="hero__actions">
+        <a href="contact.html" class="hero__btn hero__btn--primary">Request Services</a>
+        <a href="services.html" class="hero__btn hero__btn--secondary">Explore Services</a>
+      </div>
+
+      <div class="hero__services-ticker">
+        <div class="hero__services-track">
+
+          <a href="facilities-management.html" class="hero__service-item">Facilities Management</a>
+          <a href="security.html" class="hero__service-item">Security</a>
+          <a href="construction-logistics.html" class="hero__service-item">Construction Logistics</a>
+          <a href="access-solutions.html" class="hero__service-item">Access Solutions</a>
+          <a href="data-centre-cleaning.html" class="hero__service-item">Data Centre Cleaning</a>
+
+          <!-- duplicate 1 -->
+          <a href="facilities-management.html" class="hero__service-item" aria-hidden="true">Facilities Management</a>
+          <a href="security.html" class="hero__service-item" aria-hidden="true">Security</a>
+          <a href="construction-logistics.html" class="hero__service-item" aria-hidden="true">Construction Logistics</a>
+          <a href="access-solutions.html" class="hero__service-item" aria-hidden="true">Access Solutions</a>
+          <a href="data-centre-cleaning.html" class="hero__service-item" aria-hidden="true">Data Centre Cleaning</a>
+
+          <!-- duplicate 2 -->
+          <a href="facilities-management.html" class="hero__service-item" aria-hidden="true">Facilities Management</a>
+          <a href="security.html" class="hero__service-item" aria-hidden="true">Security</a>
+          <a href="construction-logistics.html" class="hero__service-item" aria-hidden="true">Construction Logistics</a>
+          <a href="access-solutions.html" class="hero__service-item" aria-hidden="true">Access Solutions</a>
+          <a href="data-centre-cleaning.html" class="hero__service-item" aria-hidden="true">Data Centre Cleaning</a>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-band">
+  <div class="stats-band__border-top"></div>
+  <div class="stats-band__wrap">
+    <div class="stats-band__grid">
+
+      <div class="stats-band__item">
+        <div class="stats-band__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="8.25"></circle>
+            <path d="M12 7.5V12L15.2 14"></path>
+          </svg>
+        </div>
+        <div class="stats-band__stat">
+          <span class="stats-band__number" data-target="17" data-suffix="+">17+</span>
+          <span class="stats-band__label">Years of Experience</span>
+        </div>
+      </div>
+
+      <div class="stats-band__item">
+        <div class="stats-band__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <rect x="4.5" y="6" width="15" height="12" rx="1.8"></rect>
+            <path d="M8 10.5h8M8 14h5"></path>
+          </svg>
+        </div>
+        <div class="stats-band__stat">
+          <span class="stats-band__number" data-target="100" data-suffix="+">100+</span>
+          <span class="stats-band__label">Projects Delivered</span>
+        </div>
+      </div>
+
+      <div class="stats-band__item">
+        <div class="stats-band__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <rect x="5" y="5" width="14" height="14" rx="1.8"></rect>
+            <path d="M9 5V3.5M15 5V3.5M9 20.5V19M15 20.5V19M5 9H3.5M5 15H3.5M20.5 9H19M20.5 15H19"></path>
+          </svg>
+        </div>
+        <div class="stats-band__stat">
+          <span class="stats-band__number" data-target="6" data-suffix="M+">6M+</span>
+          <span class="stats-band__label">m² Delivered</span>
+        </div>
+      </div>
+
+      <div class="stats-band__item">
+        <div class="stats-band__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M16.5 18.5v-1.1a3.1 3.1 0 0 0-3.1-3.1h-2.8a3.1 3.1 0 0 0-3.1 3.1v1.1"></path>
+            <circle cx="12" cy="9" r="3"></circle>
+            <path d="M18.7 18v-.8a2.4 2.4 0 0 0-1.9-2.3"></path>
+            <path d="M7.2 14.9a2.4 2.4 0 0 0-1.9 2.3v.8"></path>
+          </svg>
+        </div>
+        <div class="stats-band__stat">
+          <span class="stats-band__number" data-target="500" data-suffix="+">500+</span>
+          <span class="stats-band__label">Workers Worldwide</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <div class="stats-band__border-bottom"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-feature">
+  <div class="about-feature__bg-shape" aria-hidden="true"></div>
+  <div class="container about-feature__grid">
+<div class="about-feature__content reveal-sequence">
+
+  <h2 class="about-feature__title seq-item">
+    Specialist security for environments that can't afford downtime.
+  </h2>
+
+      <p class="about-feature__text seq-item">
+        PFC delivers professional security services for commercial facilities, construction sites, and critical operations — places where safety, control, and reliability aren't optional.
+      </p>
+
+      <p class="about-feature__text seq-item">
+        Our trained teams combine on-site presence, structured procedures, and modern monitoring to keep your people, assets, and operations protected around the clock. Every site is backed by clear reporting, close client coordination, and a standard of accountability you can measure.
+      </p>
+
+       <a href="about.html" class="hero__btn hero__btn--secondary about-feature__button seq-item">
+    Read More
+  </a>
+</div>
+
+<div class="about-feature__media">
+  <div class="about-feature__image-wrap about-parallax-card">
+    <img src="../images/images.webp" alt="PFC team on site" class="about-parallax-image">
+  </div>
+</div>
+</div>
+</section>
+
+<div class="section-fade"></div>
+<!-- =========================
+     WHY PFC 2
+========================= -->
+<section class="why-pfc" id="why-pfc">
+  <div class="container">
+    <div class="why-pfc__intro">
+      <h2>Why Clients Choose PFC</h2>
+    </div>
+
+    <div class="why-pfc__tabs">
+      <button class="why-pfc__tab" data-tab="reliability" type="button">
+        <span class="why-pfc__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z"></path>
+            <path d="M9.5 12l1.8 1.8L15 10.2"></path>
+          </svg>
+        </span>
+        <span class="why-pfc__label">Operational Reliability</span>
+      </button>
+
+      <button class="why-pfc__tab" data-tab="personnel" type="button">
+        <span class="why-pfc__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9.5" cy="7" r="3"></circle>
+            <path d="M20 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16.5 4.13a3 3 0 0 1 0 5.74"></path>
+          </svg>
+        </span>
+        <span class="why-pfc__label">Experienced Personnel</span>
+      </button>
+
+      <button class="why-pfc__tab" data-tab="flexibility" type="button">
+        <span class="why-pfc__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 6h11"></path>
+            <path d="M8 12h8"></path>
+            <path d="M8 18h11"></path>
+            <path d="M3 6h.01"></path>
+            <path d="M3 12h.01"></path>
+            <path d="M3 18h.01"></path>
+          </svg>
+        </span>
+        <span class="why-pfc__label">Flexible Service Delivery</span>
+      </button>
+    </div>
+
+    <div class="why-pfc__panel-wrap">
+      <div class="why-pfc__panel" data-content="reliability">
+        <div class="why-pfc__panel-inner">
+          <h3>Operational Reliability</h3>
+          <p>
+            Our teams deliver dependable support across every site, ensuring consistent
+            standards, responsive service and minimal disruption to day-to-day operations.
+            From routine facility support to critical operational environments, reliability
+            remains central to everything we do.
+          </p>
+        </div>
+      </div>
+
+      <div class="why-pfc__panel" data-content="personnel">
+        <div class="why-pfc__panel-inner">
+          <h3>Experienced Personnel</h3>
+          <p>
+            We provide trained and professional personnel who understand the importance
+            of presentation, safety, accountability and service quality. Every team member
+            contributes to a dependable client experience built on professionalism and care.
+          </p>
+        </div>
+      </div>
+
+      <div class="why-pfc__panel" data-content="flexibility">
+        <div class="why-pfc__panel-inner">
+          <h3>Flexible Service Delivery</h3>
+          <p>
+            No two sites are identical. That is why our services are tailored to each
+            client’s requirements, allowing us to adapt to changing operational demands,
+            project timelines and site-specific conditions with efficiency and control.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- SERVICES PREVIEW — desktop card grid -->
+<section class="services-preview services-preview--desktop" id="services">
+  <div class="services-preview__bg-shape" aria-hidden="true"></div>
+
+  <div class="container services-preview__inner">
+    <div class="section-heading">
+      <h2 class="services-title-h1">Our core services.</h2>
+    </div>
+
+    <div class="services-grid">
+      <article class="service-card service-card--hover-image">
+        <div class="service-card__bg-image">
+          <img src="../images/facilities22.jpg" alt="Facilities management">
+        </div>
+        <div class="service-card__cursor-light"></div>
+        <div class="service-body">
+          <h3 class="service-title">Facilities Management</h3>
+          <p class="service-description">Integrated facilities support to keep buildings and operational spaces running smoothly and efficiently.</p>
+          <a href="facilities-management.html" class="text-link">See more</a>
+        </div>
+      </article>
+
+      <article class="service-card service-card--hover-image">
+        <div class="service-card__bg-image">
+          <img src="../images/security33.jpg" alt="Security services">
+        </div>
+        <div class="service-card__cursor-light"></div>
+        <div class="service-body">
+          <h3 class="service-title">Security</h3>
+          <p class="service-description">Professional security services helping protect personnel, facilities, and valuable assets.</p>
+          <a href="security.html" class="text-link">See more</a>
+        </div>
+      </article>
+
+      <article class="service-card service-card--hover-image">
+        <div class="service-card__bg-image">
+          <img src="../images/logistics22.jpg" alt="Construction logistics">
+        </div>
+        <div class="service-card__cursor-light"></div>
+        <div class="service-body">
+          <h3 class="service-title">Construction Logistics</h3>
+          <p class="service-description">Practical logistics coordination for active sites where control, access, and efficiency matter.</p>
+          <a href="construction-logistics.html" class="text-link">See more</a>
+        </div>
+      </article>
+
+      <article class="service-card service-card--hover-image">
+        <div class="service-card__bg-image">
+          <img src="../images/datacentercleaning33.jpg" alt="Data centre cleaning">
+        </div>
+        <div class="service-card__cursor-light"></div>
+        <div class="service-body">
+          <h3 class="service-title">Data Centre Cleaning</h3>
+          <p class="service-description">Specialist cleaning support for sensitive technical environments requiring precision and care.</p>
+          <a href="data-centre-cleaning.html" class="text-link">See more</a>
+        </div>
+      </article>
+
+      <article class="service-card service-card--hover-image">
+        <div class="service-card__bg-image">
+          <img src="../images/accesscontrol22.jpg" alt="Access solutions">
+        </div>
+        <div class="service-card__cursor-light"></div>
+        <div class="service-body">
+          <h3 class="service-title">Access Solutions</h3>
+          <p class="service-description">Safe and practical access services designed for specialist operational and site requirements.</p>
+          <a href="access-solutions.html" class="text-link">See more</a>
+        </div>
+      </article>
+
+      <article class="services-note">
+        <div class="services-note__inner">
+          <span class="services-note__eyebrow">Tailored Solutions</span>
+          <h3 class="services-note__title">Need something more bespoke?</h3>
+          <p class="services-note__text">If your requirements fall outside our core service areas, our team can provide a tailored solution to suit your project. Get in touch and we'll be happy to help.</p>
+          <a href="contact.html" class="services-note__link">Contact our team <span aria-hidden="true"></span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+    <!-- SERVICES PREVIEW — mobile list -->
+<section class="svc-list-section services-preview--mobile" id="services-mobile">
+  <div class="container">
+
+    <div class="svc-list-intro">
+      <h2>Our core services.</h2>
+    </div>
+
+    <div class="svc-list">
+
+      <a href="facilities-management.html" class="svc-row">
+        <h3 class="svc-row__heading">Facilities Management</h3>
+        <p class="svc-row__text">Integrated site support keeping buildings and operational spaces running smoothly — from routine maintenance to technical facility management across complex environments.</p>
+        <ul class="svc-row__points">
+          <li>Preventative maintenance</li>
+          <li>Technical audits</li>
+          <li>24/7 support</li>
+          <li>Lifecycle planning</li>
+        </ul>
+      </a>
+
+      <a href="security.html" class="svc-row">
+        <h3 class="svc-row__heading">Security</h3>
+        <p class="svc-row__text">Professional site protection safeguarding personnel, assets and operational continuity — with structured access control and responsive incident management built into every deployment.</p>
+        <ul class="svc-row__points">
+          <li>Access control</li>
+          <li>Site patrols</li>
+          <li>CCTV monitoring</li>
+          <li>Incident response</li>
+        </ul>
+      </a>
+
+      <a href="construction-logistics.html" class="svc-row">
+        <h3 class="svc-row__heading">Construction Logistics</h3>
+        <p class="svc-row__text">Structured coordination of materials, workforce and access to maintain efficient project flow across constrained and technically demanding sites.</p>
+        <ul class="svc-row__points">
+          <li>Site coordination</li>
+          <li>Material handling</li>
+          <li>Programme support</li>
+          <li>Access planning</li>
+        </ul>
+      </a>
+
+      <a href="data-centre-cleaning.html" class="svc-row">
+        <h3 class="svc-row__heading">Data Centre Cleaning</h3>
+        <p class="svc-row__text">Controlled environment cleaning supporting operational integrity and compliance within sensitive technical spaces, including live data centres and mission-critical facilities.</p>
+        <ul class="svc-row__points">
+          <li>Technical cleaning</li>
+          <li>Contamination control</li>
+          <li>Raised floor care</li>
+          <li>Commissioning support</li>
+        </ul>
+      </a>
+
+      <a href="access-solutions.html" class="svc-row">
+        <h3 class="svc-row__heading">Access Solutions</h3>
+        <p class="svc-row__text">Safe and engineered access systems for installation, maintenance and inspection works at height and in restricted areas — designed and managed to keep operations running.</p>
+        <ul class="svc-row__points">
+          <li>Scaffolding</li>
+          <li>Mobile access</li>
+          <li>Edge protection</li>
+          <li>Temporary works</li>
+        </ul>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     CLIENTS
+========================= -->
+<section class="clients-section" id="clients">
+
+    <div class="clients-marquee">
+      <div class="clients-track">
+        <div class="client-logo"><img src="../images/clients/Equinix_logo.svg.png" alt="Equinix"></div>
+        <div class="client-logo"><img src="../images/clients/12390567255983.Y3JvcCw5ODQsNzcwLDcwLDA.png" alt="Client"></div>
+        <div class="client-logo"><img src="../images/clients/ADNEC-Logo-15973-768w.png" alt="ADNEC"></div>
+        <div class="client-logo"><img src="../images/clients/Expo2020_dubai.svg.png" alt="Expo 2020 Dubai"></div>
+        <div class="client-logo"><img src="../images/clients/ChatGPT Image Mar 13, 2026, 02_57_34 PM.png" alt="Client"></div>
+        <div class="client-logo"><img src="../images/clients/jotun-vector-logo.png" alt="Jotun"></div>
+        <div class="client-logo"><img src="../images/clients/mercury_logo.webp" alt="Mercury"></div>
+        <div class="client-logo"><img src="../images/clients/vantage-data-centers-logo.png" alt="Vantage Data Centers"></div>
+        <div class="client-logo"><img src="../images/clients/atlasedge.webp" alt="AtlasEdge"></div>
+        <div class="client-logo"><img src="../images/clients/Iron_Mountain_(logo).png" alt="Iron Mountain"></div>
+
+        <!-- duplicate for seamless loop -->
+        <div class="client-logo"><img src="../images/clients/Equinix_logo.svg.png" alt="Equinix"></div>
+        <div class="client-logo"><img src="../images/clients/12390567255983.Y3JvcCw5ODQsNzcwLDcwLDA.png" alt="Client"></div>
+        <div class="client-logo"><img src="../images/clients/ADNEC-Logo-15973-768w.png" alt="ADNEC"></div>
+        <div class="client-logo"><img src="../images/clients/Expo2020_dubai.svg.png" alt="Expo 2020 Dubai"></div>
+        <div class="client-logo"><img src="../images/clients/ChatGPT Image Mar 13, 2026, 02_57_34 PM.png" alt="Client"></div>
+        <div class="client-logo"><img src="../images/clients/jotun-vector-logo.png" alt="Jotun"></div>
+        <div class="client-logo"><img src="../images/clients/mercury_logo.webp" alt="Mercury"></div>
+        <div class="client-logo"><img src="../images/clients/vantage-data-centers-logo.png" alt="Vantage Data Centers"></div>
+        <div class="client-logo"><img src="../images/clients/atlasedge.webp" alt="AtlasEdge"></div>
+        <div class="client-logo"><img src="../images/clients/Iron_Mountain_(logo).png" alt="Iron Mountain"></div>
+      </div>
+    </div>
+</section>
+
+<!-- =========================
+     CONTACT
+========================= -->
+<section class="contact-band" id="contact">
+
+  <div class="container">
+
+    <div class="contact-band__grid">
+
+      <!-- LEFT INTRO -->
+      <div class="contact-band__intro">
+
+        <div class="contact-band__brand">
+          <img src="../images/pfc-logo-dark copy.png" alt="PFC Logo">
+        </div>
+
+        <p class="contact-band__text">
+          PFC delivers dependable operational support across facilities management,
+          security, construction logistics, access solutions and specialist cleaning
+          services for demanding operational environments.
+        </p>
+
+      </div>
+
+      <!-- CONTACT -->
+      <div class="contact-band__col">
+
+        <h3 class="contact-band__title">Get in Touch</h3>
+
+        <div class="contact-band__links">
+          <a href="mailto:info@pfcgmbh.de">info@pfcgmbh.de</a>
+          <a href="tel:+4915737816249">+49 157 37816249</a>
+        </div>
+
+      </div>
+
+      <!-- ADDRESS -->
+      <div class="contact-band__col">
+
+        <h3 class="contact-band__title">Head Office</h3>
+
+        <p class="contact-band__info">
+          Kaiser-Friedrich-Promenade 12<br>
+          61348 Bad Homburg v. d. Höhe<br>
+          Germany
+        </p>
+
+      </div>
+
+      <!-- SOCIAL -->
+      <div class="contact-band__col">
+
+        <h3 class="contact-band__title">Follow Us</h3>
+
+        <div class="contact-band__socials">
+          <a href="https://www.linkedin.com/company/pfc-gulf/?locale=en_US" class="contact-band__social" target="_blank" rel="noopener noreferrer">in</a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+  </main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+
+    <div class="footer-brand">
+      <strong class="footer-company">PFC GmbH</strong>
+      <p class="footer-tagline">Perfect Finish Coatings</p>
+    </div>
+
+    <div class="footer-contact">
+      <a href="mailto:info@pfcgmbh.de" class="footer-email">
+        info@pfcgmbh.de
+      </a>
+
+      <span class="footer-address">
+        Kaiser-Friedrich-Promenade 12, 61348 Bad Homburg v. d. Höhe
+      </span>
+    </div>
+
+  </div>
+</footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
